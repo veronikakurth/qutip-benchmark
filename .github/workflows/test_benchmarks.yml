@@ -1,5 +1,5 @@
 name: Test Benchmarks
-
+# just a comment!
 
 on:
   push:
